@@ -1,0 +1,43 @@
+[project]
+name = 'Food-Donation-Verification'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Food-Donation-Verification]
+path = 'contracts/Food-Donation-Verification.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Donation-Analytics]
+path = 'contracts/Donation-Analytics.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.Food-Safety-Alerts]
+path = 'contracts/Food-Safety-Alerts.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Donation-Rewards]
+path = 'contracts/Donation-Rewards.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.Donation-Disputes]
+path = 'contracts/Donation-Disputes.clar'
+clarity_version = 3
+epoch = 3.1
+
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
