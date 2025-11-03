@@ -29,6 +29,10 @@ path = 'contracts/Donation-Disputes.clar'
 clarity_version = 3
 epoch = 3.1
 
+[contracts.Donation-Inventory]
+path = 'contracts/Donation-Inventory.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
